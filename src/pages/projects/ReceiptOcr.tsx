@@ -19,7 +19,9 @@ function ReceiptOcr() {
         <section className="mb-16">
           <p className="mb-3 text-sm font-semibold text-blue-600">AI PROJECT</p>
 
-          <h1 className="mb-5 text-4xl font-bold text-slate-900">Receipt AI</h1>
+          <h1 className="mb-5 text-4xl font-bold text-slate-900">
+            AI OCR 연동 서비스
+          </h1>
 
           <p className="mb-6 text-lg leading-relaxed text-slate-600">
             Java/Spring Boot와 Python/FastAPI를 REST API로 연동하여 PaddleOCR-VL
