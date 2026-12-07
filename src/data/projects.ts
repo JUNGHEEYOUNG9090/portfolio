@@ -2,7 +2,7 @@ import parrotThumbnail from "../../public/images/parrot-rag-thumbnail.png";
 import geumbangThumbnail from "../../public/images/geumbang-thumbnail.gif";
 import culturemateThumbnail from "../../public/images/culturemate-thumbnail.png";
 import receiptocrthumbnail from "../../public/images/receipt-ocr-thumbnail.png";
-import receiptagenthumbnail from "../../public/images/ledger_read.png";
+import receiptagenthumbnail from "../../public/images/ledger-thumbnail.png";
 
 export const projects = [
   {

@@ -50,7 +50,7 @@ function ReceiptAccountingAgent() {
           </div>
 
           <img
-            src="/images/ledger_read.png"
+            src="/images/ledger-thumbnail.png"
             alt="Receipt Accounting Agent"
             className="mx-auto max-h-[600px] rounded-xl"
           />
