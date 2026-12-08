@@ -8,7 +8,7 @@ export const projects = [
   {
     id: 0,
 
-    title: "Receipt Accounting Agent",
+    title: "영수증 회계 자동화 Agent",
 
     description:
       "영수증 이미지를 분석하여 OCR + LLM과 Vision 방식의 결과를 비교하고, LangGraph 기반 Workflow를 통해 지출 항목을 자동 분류하여 가계부 데이터로 저장하는 AI 서비스입니다.",

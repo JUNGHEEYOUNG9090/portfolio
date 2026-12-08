@@ -19,7 +19,7 @@ function ReceiptAccountingAgent() {
           <p className="mb-3 text-sm font-semibold text-blue-600">AI PROJECT</p>
 
           <h1 className="mb-5 text-4xl font-bold text-slate-900">
-            Receipt Accounting Agent
+            영수증 회계 자동화 Agent (Receipt Accounting Agent)
           </h1>
 
           <p className="mb-6 text-lg leading-relaxed text-slate-600">
